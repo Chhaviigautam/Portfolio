@@ -1,4 +1,4 @@
-# 🚀 Full-Stack Developer Portfolio
+# Portfolio
 
 A professional, dynamic, and fully responsive developer portfolio website. This project is built as a monorepo consisting of a **Next.js frontend** and a **Node.js/Express backend** connected to a **MongoDB database**.
 
